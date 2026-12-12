@@ -105,3 +105,7 @@ there is nothing else to run. Use one instance: live updates use an in-process e
 Point Meta's webhook at `https://<your-host>/webhook`. Behind a proxy or tunnel such as ngrok, set
 `BETTER_AUTH_URL` to the public URL, not localhost, or sign-in cookies and share links break.
 To load the demo data on a deployed instance, run `pnpm demo:seed` in the container.
+
+## License
+
+[MIT](LICENSE)
